@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display-Student</title>
+</head>
+<body>
+
+        <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Age</th>
+        </tr>
+
+        <% students.forEach(student => { %>
+            <tr>
+            <td><%= student.sname %></td>
+            <td><%= student.semail %></td>
+            <td><%= student.sage %></td>
+            <td><a href="/update-student">Edit</a></td>
+            <td><a href="/delete-student">Delete</a></td>
+            </tr>
+        <% }) %>
+</table>
+
+</body>
+</html>

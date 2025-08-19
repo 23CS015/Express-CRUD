@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add-Product</title>
+</head>
+<body>
+        <table border="1">
+            <tr>
+                <th>ID</th>
+                <th>Product Name</th>
+                <th>Product Details</th>
+                <th>Product Price</th>
+                <th>Actions</th>
+            </tr>
+            <% for(var i = 0; i < mydata.length; i++){ %>
+            <tr>
+                <td><%= i+1 %></td>
+                <td><%= mydata[i].pname %></td>
+                <td><%= mydata[i].pdetails %></td>
+                <td><%= mydata[i].pprice %></td>
+                <td><a href="/update-product/<%= mydata[i]._id %>">EDIT</a> | <a href="/delete-product/<%= mydata[i]._id %>">DELETE</a></td>
+                
+            </tr>            
+            <% } %>
+        </table>
+</body>
+</html>
